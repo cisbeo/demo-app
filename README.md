@@ -1,3 +1,3 @@
 # demo-app
 
-Une petite factroy de test.
+Une petite factory de test.
